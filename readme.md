@@ -179,6 +179,13 @@ Extra info (TypeScript type).
   — index of `start` in `parent`
 * `end` (`number`)
   — index of `end` in `parent`
+* `attributes` (`string`)
+  — attributes of the start marker after the `start` keyword
+* `parameters` (`Object`)
+  — parsed attributes of the start marker
+
+For example, `<!--foo start bar=42-->` results in `info.attributes` being
+`'bar=42'` and `info.parameters` being `{bar: 42}`.
 
 ## Types
 
